@@ -1,0 +1,22 @@
+a tauriv2 + rust + https://github.com/openai/codex fork file explorer search bar 
+
+The user can prompt the AI to find a file by using natural language
+The user can prompt the AI to find a conversation message from an app connected to the computer by using natural language
+The user can prompt the AI to find logs and analyse bugs that are contained on the user's computer 
+The user can ask the AI what is taking so much space on my computer 
+The user can ask the AI to know if a file is safely removable
+The user can ask the AI to mark files as automatically tagged removable or not
+The user can ask the AI about the consequences of removing a file
+
+Let's work on it using the API first approach, final distribution is on Linux, Windows 11 and MacOS. 
+Backend server is connected to a frontend in tauri v2 + vite + tailwind + react.
+
+The frontend can : 
+
+As a user I can setup the software to be opened using a shortcut with the keyboard
+As a user I can setup the software to  be always running
+As a user I can setup the software to use different AI Providers or a local provider
+
+---
+
+
